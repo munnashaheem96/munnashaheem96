@@ -1,55 +1,56 @@
 # Hi there 👋, I'm Munna Shaheem
 
-🎓 Final Year Bachelor of Engineering (B.E.) student in Computer Science and Engineering.
+🎓 Final Year B.E. Computer Science and Engineering student at Sri Shanmugha College of Engineering and Technology, Salem.
 
-I am a passionate Software Developer and aspiring Cloud Engineer with a strong interest in building scalable applications and modern cloud-based solutions. My journey in technology started with mobile application development using Flutter, and it has evolved towards cloud computing, Linux system administration, and DevOps practices.
+I am a passionate Software Developer and aspiring Cloud Engineer with hands-on experience in Flutter application development and a strong foundation in software engineering principles. My experience includes building real-world applications using Flutter, Firebase, REST APIs, and modern development tools.
 
-I enjoy transforming ideas into real-world applications while continuously expanding my knowledge in emerging technologies. I believe in continuous learning, collaboration, and contributing to innovative projects that create meaningful impact.
+Currently, I am expanding my expertise in Cloud Computing, Linux, and DevOps technologies with the goal of designing, deploying, and managing scalable cloud infrastructure. I enjoy solving problems, learning emerging technologies, and developing solutions that create real-world impact.
 
-## 🚀 Current Focus
-- Mobile Application Development using Flutter
-- Cloud Computing and Cloud Infrastructure
-- Linux System Administration
-- DevOps Tools and Practices
-- Open Source Contribution
+## 🚀 What I'm Working On
+- ☁️ Learning Cloud Engineering, AWS, and DevOps
+- 🐧 Exploring Linux System Administration
+- 📱 Building cross-platform mobile applications using Flutter
+- 🌐 Contributing to real-world software projects
+- 📚 Continuously improving problem-solving and software engineering skills
 
 ## 💻 Technical Skills
 
-### Programming & Development
-- Dart
-- JavaScript
-- HTML5
-- CSS3
+### Languages
+`Java` `Python` `Dart` `JavaScript` `C` `C++` `SQL`
 
-### Mobile Development
-- Flutter
-- Firebase
+### Mobile & Frontend Development
+`Flutter` `Firebase` `React` `HTML5` `CSS3`
 
 ### Cloud & DevOps
-- Linux
-- Git & GitHub
-- Cloud Computing Fundamentals
-- Docker (Learning)
-- AWS (Learning)
+`Linux` `Git` `GitHub` `Cloud Computing`
+`Docker` *(Learning)* `AWS` *(Learning)*
 
-### Tools & Technologies
-- Visual Studio Code
-- Android Studio
-- Firebase Console
-- Git
+### Backend & Database
+`REST APIs`
+`Firebase Authentication`
+`Cloud Firestore`
+
+### Tools
+`VS Code` `Android Studio` `Figma`
+`Canva` `Adobe Photoshop`
 
 ## 🌱 Currently Learning
-- Cloud Engineering
 - AWS Cloud Services
 - Docker & Containerization
 - Kubernetes
-- DevOps and CI/CD
+- CI/CD Pipelines
 - Infrastructure Automation
+- DevOps Practices
 
-## 🎯 Career Objective
-To build a successful career as a Cloud Engineer by leveraging my software development background, problem-solving abilities, and passion for modern cloud technologies to design, deploy, and manage scalable and reliable systems.
+## 🎯 Career Goal
+To leverage my software development background and cloud expertise to build scalable, secure, and highly available systems as a Cloud Engineer.
+
+## 📂 Featured Projects
+🔹 **Integrated Emergency Response System for Blood Donation & Pharmacy Availability**
+
+🔹 **College Outpass Management Application**
 
 ## 🤝 Let's Connect
-I am always open to collaborating on interesting projects, contributing to open-source initiatives, and connecting with fellow developers and cloud enthusiasts.
+I'm always open to collaborating on innovative projects, open-source contributions, and connecting with developers and cloud enthusiasts worldwide.
 
-*"Continuous learning and consistent improvement drive innovation."* 🚀
+> *"Code, Learn, Build, and Scale."* 🚀
